@@ -9,3 +9,4 @@ Didn't get enough of Wordle? Here are some popular [Wordle](https://www.nytimes.
 - [Nerdle](https://nerdlegame.com/) Wordle but you're guessing a calculation
 - [Chordle](https://www.chordle.synthase.cc/) Wordle but chords!
 - [SWordle](https://wordle.starwars.guide/) Star Wars Wordle
+- [WordJump](https://wordjump.fun/) A free daily word ladder: change one letter at a time to climb from the start word to the target word.
